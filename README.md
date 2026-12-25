@@ -40,7 +40,7 @@ qc.news_flash(source="cls")
 qc.news_flash(source="quantcoda")  # 国际综合，Pro / Expert
 ```
 
-[快讯接入指南](https://quantcoda.com/zh/docs#v1-news-flash)列出七个信源的代码和 WSS 示例。用 `news_flash` 每次查询一个信源。Pro 和 Expert 用户还可以用同一把 API Key 通过 WebSocket 订阅多个信源。
+[快讯接入指南](https://quantcoda.com/docs#v1-news-flash)列出七个信源的代码和 WSS 示例。用 `news_flash` 每次查询一个信源。Pro 和 Expert 用户还可以用同一把 API Key 通过 WebSocket 订阅多个信源。
 
 - Key 也可以放环境变量 `QUANTCODA_TOKEN`，省去 `set_token`
 - 全部接口一览：`qc.endpoints()`（方法名、路径、套餐、参数与返回字段）
